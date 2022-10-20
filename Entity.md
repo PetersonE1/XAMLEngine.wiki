@@ -1,4 +1,3 @@
-# Entity
 Entity is a base class that functions similarly to UnityEngine's MonoBehaviour.
 
 ## Fields and Static Methods
