@@ -10,14 +10,23 @@ Contains all keys pressed on the current frame.
 #### `public static List<Key> keysReleasedThisFrame`
 Contains all keys released on the current frame.
 
-#### `public static bool MouseHeld`
+#### `public static bool MouseHeldLeft`
 Evaluates to true if the mouse left button is currently held.
 
-#### `public static bool MouseClicked`
+#### `public static bool MouseClickedLeft`
 Evaluates to true if the mouse left button was pressed on the current frame.
 
-#### `public static bool MouseReleased`
+#### `public static bool MouseReleasedLeft`
 Evaluates to true if the mouse left button was released on the current frame.
+
+#### `public static bool MouseHeldRight`
+Evaluates to true if the mouse right button is currently held.
+
+#### `public static bool MouseClickedRight`
+Evaluates to true if the mouse right button was pressed on the current frame.
+
+#### `public static bool MouseReleasedRight`
+Evaluates to true if the mouse right button was released on the current frame.
 
 ## Methods
 #### `public static bool IsPressed(Key key)`
